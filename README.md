@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 useragent = { git = "https://github.com/Bindles/useragent" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
